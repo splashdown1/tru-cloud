@@ -1,2 +1,9 @@
-# tru-cloud
-TRU Cloud — observational cloud classification only. What you can see. No forecast. A gap stays a gap.
+# TRU Cloud
+
+Observational cloud classification only.
+
+What you can see. No forecast. A gap stays a gap.
+
+**Run it:** open `index.html` locally or view on GitHub Pages once enabled.
+
+Offline. Source-bound. Single file.
